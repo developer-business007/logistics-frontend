@@ -1,0 +1,28 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  gap: 12px;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.dashboard h1 {
+  margin: 0;
+  font-size: 40px;
+  letter-spacing: -0.8px;
+}
+
+.coming-soon {
+  margin: 0;
+  font-size: 18px;
+  color: var(--text);
+}
+
+@media (max-width: 1024px) {
+  .dashboard h1 {
+    font-size: 28px;
+  }
+}
